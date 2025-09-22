@@ -1,0 +1,103 @@
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL Model Converter.csproj.AssemblyReference.cache
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Converter.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.ChangeOutfitset.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.CryptoPanel.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteAnimation.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteAttachment.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteOutfit.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DimOverlay.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.FileSelectionPanel.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.LogDetailView.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.NewAnimation.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.NewAttachmentSet.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.NewOutfit.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.RenameAnimation.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.Boundary.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.CharacterToCollada.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.CharacterToRyl.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.GearToCollada.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.GearToRyl.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.Settings.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.StaticToCollada.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.StaticToRyl.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.Model_Viewer.ViewerPanel.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL_Model_Converter.Properties.Resources.resources
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL Model Converter.csproj.GenerateResource.cache
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL Model Converter.csproj.CoreCompileInputs.cache
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\bin\Debug\RYL Model Converter.exe
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\bin\Debug\RYL Model Converter.pdb
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\bin\Debug\MonoGame.Framework.dll
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL Mode.B9606AB5.Up2Date
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL Model Converter.exe
+C:\Users\alper\source\repos\RYL Model Converter\RYL Model Converter\obj\Debug\RYL Model Converter.pdb
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\RYL Model Converter.exe
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\RYL Model Converter.pdb
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\MonoGame.Framework.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.MediaFoundation.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.XAudio2.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.DXGI.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.Direct3D11.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.Direct2D1.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\bin\Debug\SharpDX.XInput.dll
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL Model Converter.csproj.AssemblyReference.cache
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Converter.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.ChangeOutfitset.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.CryptoPanel.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteAnimation.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteAttachment.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteOutfit.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.DimOverlay.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.FileSelectionPanel.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.LogDetailView.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.NewAnimation.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.NewAttachmentSet.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.NewOutfit.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Popup.RenameAnimation.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.Boundary.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.CharacterToCollada.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.CharacterToRyl.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.GearToCollada.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.GearToRyl.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.Settings.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.StaticToCollada.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.GUI.Tabs.StaticToRyl.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.Model_Viewer.ViewerPanel.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL_Model_Converter.Properties.Resources.resources
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL Model Converter.csproj.GenerateResource.cache
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL Model Converter.csproj.CoreCompileInputs.cache
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL Mode.B9606AB5.Up2Date
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL Model Converter.exe
+C:\Users\eykal\Desktop\RYL Model Converter SRC\RYL Model Converter\obj\Debug\RYL Model Converter.pdb
+C:\Users\Mal\Desktop\RYL Model Converter SRC\bin\Debug\RYL Model Converter.exe
+C:\Users\Mal\Desktop\RYL Model Converter SRC\bin\Debug\RYL Model Converter.pdb
+C:\Users\Mal\Desktop\RYL Model Converter SRC\bin\Debug\MonoGame.Framework.dll
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL Model Converter.csproj.AssemblyReference.cache
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Converter.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.ChangeOutfitset.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.CryptoPanel.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteAnimation.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteAttachment.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.DeleteOutfit.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.DimOverlay.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.FileSelectionPanel.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.LogDetailView.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.NewAnimation.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.NewAttachmentSet.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.NewOutfit.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Popup.RenameAnimation.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.Boundary.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.CharacterToCollada.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.CharacterToRyl.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.GearToCollada.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.GearToRyl.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.Settings.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.StaticToCollada.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.GUI.Tabs.StaticToRyl.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.Model_Viewer.ViewerPanel.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL_Model_Converter.Properties.Resources.resources
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL Model Converter.csproj.GenerateResource.cache
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL Model Converter.csproj.CoreCompileInputs.cache
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL Mode.B9606AB5.Up2Date
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL Model Converter.exe
+C:\Users\Mal\Desktop\RYL Model Converter SRC\obj\Debug\RYL Model Converter.pdb
